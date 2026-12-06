@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<!-- saved from url=(0135)http://localhost:63342/crisruen%20M.%20Fuerzas%20portfolio/website/index.html?_ijt=e7b2oog6gfq18f20ivtrgmlolm&_ij_reload=RELOAD_ON_SAVE -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crisruen Fuerzas | Personal Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #0b1120;
+            color: #ffffff;
+            line-height: 1.7;
+        }
+
+        /* NAVIGATION */
+        header {
+            background: #111a2e;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #253553;
+        }
+
+        .logo {
+            color: #38bdf8;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 90px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 40px;
+            color: #38bdf8;
+        }
+
+        /* HOME */
+        #home {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .home-content {
+            max-width: 650px;
+        }
+
+        .home-content h3 {
+            color: #38bdf8;
+            font-size: 23px;
+        }
+
+        .home-content h1 {
+            font-size: 48px;
+            margin: 12px 0;
+        }
+
+        .home-content h2 {
+            color: #a78bfa;
+            font-size: 25px;
+            margin-bottom: 18px;
+        }
+
+        .home-content p {
+            color: #cbd5e1;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #38bdf8;
+            color: #0b1120;
+        }
+
+        .home-image {
+            width: 280px;
+            height: 280px;
+            border: 5px solid #38bdf8;
+            border-radius: 50%;
+            overflow: hidden;
+            background: #1e293b;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #94a3b8;
+            text-align: center;
+        }
+
+        .home-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* ABOUT */
+        #about {
+            background: #111a2e;
+        }
+
+        .about-content {
+            max-width: 850px;
+            margin: auto;
+            text-align: center;
+            color: #cbd5e1;
+        }
+
+        .about-content p {
+            margin-bottom: 20px;
+        }
+
+        .info-box {
+            margin-top: 30px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+            text-align: left;
+        }
+
+        .info-item {
+            background: #1e293b;
+            padding: 18px;
+            border-radius: 8px;
+            border-left: 4px solid #38bdf8;
+        }
+
+        .info-item strong {
+            color: #38bdf8;
+        }
+
+        /* SKILLS */
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+        }
+
+        .skill-card {
+            background: #17243b;
+            padding: 30px 20px;
+            text-align: center;
+            border-radius: 10px;
+            border: 1px solid #263b5b;
+            transition: 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-7px);
+            border-color: #38bdf8;
+        }
+
+        .skill-card h3 {
+            color: #38bdf8;
+            margin-bottom: 12px;
+        }
+
+        .skill-card p {
+            color: #cbd5e1;
+        }
+
+        .skill-icon {
+            font-size: 35px;
+            margin-bottom: 12px;
+        }
+
+        /* EDUCATION */
+        #education {
+            background: #111a2e;
+        }
+
+        .education-box {
+            max-width: 750px;
+            margin: auto;
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 10px;
+            border-left: 5px solid #38bdf8;
+        }
+
+        .education-box h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .education-box p {
+            color: #cbd5e1;
+            margin-bottom: 8px;
+        }
+
+        .experience-box {
+            max-width: 750px;
+            margin: 25px auto 0;
+            background: #1e293b;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        .experience-box h3 {
+            color: #a78bfa;
+            margin-bottom: 10px;
+        }
+
+        /* CONTACT */
+        .contact-container {
+            max-width: 650px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .contact-container p {
+            color: #cbd5e1;
+            margin-bottom: 20px;
+        }
+
+        .contact-info {
+            background: #17243b;
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 25px;
+        }
+
+        .contact-info a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #080d18;
+            text-align: center;
+            padding: 22px;
+            color: #94a3b8;
+            border-top: 1px solid #253553;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0;
+                font-size: 13px;
+            }
+
+            #home {
+                justify-content: center;
+                text-align: center;
+                padding-top: 60px;
+            }
+
+            .home-content h1 {
+                font-size: 35px;
+            }
+
+            .home-image {
+                width: 220px;
+                height: 220px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+    <div class="logo">CF.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME SECTION -->
+<section id="home">
+
+    <div class="home-content">
+        <h3>Hello, Welcome to My Portfolio!</h3>
+
+        <h1>I'm Crisruen Fuerzas</h1>
+
+        <h2>BS Mechatronics Student</h2>
+
+        <p>
+            A passionate and motivated student of Mechatronics Engineering
+            who is interested in technology, electronics, robotics,
+            and mechanical systems. I am always willing to learn,
+            explore new ideas, and develop my technical skills.
+        </p>
+
+        <a href="http://localhost:63342/crisruen%20M.%20Fuerzas%20portfolio/website/index.html?_ijt=e7b2oog6gfq18f20ivtrgmlolm&amp;_ij_reload=RELOAD_ON_SAVE#about" class="btn">Discover More</a>
+        <a href="http://localhost:63342/crisruen%20M.%20Fuerzas%20portfolio/website/index.html?_ijt=e7b2oog6gfq18f20ivtrgmlolm&amp;_ij_reload=RELOAD_ON_SAVE#contact" class="btn">Contact Me</a>
+    </div>
+
+    <div class="home-image">
+        <!-- Add your profile picture here -->
+        <img src="image.png.jpg" onerror="this.style.display='none.'; this.parentElement.innerHTML='Add Your&lt;br&gt;Profile Photo';">
+    </div>
+
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-content">
+
+        <p>
+            My name is <strong>Crisruen Fuerzas</strong>, and I am
+            currently taking Bachelor of Science in Mechatronics
+            at Cebu Technological University – Danao Campus.
+        </p>
+
+        <p>
+            I am a responsible, hardworking, and motivated student
+            who is eager to learn new things, improve my skills,
+            and gain knowledge in technology and engineering.
+            I enjoy understanding how machines, electronic devices,
+            and automated systems work.
+        </p>
+
+        <p>
+            As a Mechatronics student, I want to develop my abilities
+            in electrical systems, mechanical technology, robotics,
+            and automation. I also value teamwork, discipline,
+            creativity, and problem-solving.
+        </p>
+
+        <p>
+            My goal is to become a skilled professional in the
+            field of Mechatronics and use my knowledge to contribute
+            to technological innovation and society.
+        </p>
+
+        <div class="info-box">
+
+            <div class="info-item">
+                <strong>Full Name:</strong>
+                <p>Crisruen M. Fuerzas</p>
+            </div>
+
+            <div class="info-item">
+                <strong>Degree:</strong>
+                <p>Bachelor of Science in Mechatronics</p>
+            </div>
+
+            <div class="info-item">
+                <strong>Status:</strong>
+                <p>Student</p>
+            </div>
+
+            <div class="info-item">
+                <strong>Institution:</strong>
+                <p>CTU – Danao Campus</p>
+            </div>
+
+            <div class="info-item">
+                <strong>Interests:</strong>
+                <p>Technology, Electronics, Robotics, and Machines</p>
+            </div>
+
+            <div class="info-item">
+                <strong>Career Goal:</strong>
+                <p>Mechatronics and Automation Professional</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS SECTION -->
+<section id="skills">
+
+    <h2 class="section-title">My Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <div class="skill-icon">⚡</div>
+            <h3>Electrical and Electronics</h3>
+            <p>
+                Basic knowledge of electrical components,
+                electronic circuits, and electrical systems.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🔧</div>
+            <h3>Mechanical Skills</h3>
+            <p>
+                Understanding basic mechanical components,
+                machines, tools, and equipment.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">⚙️</div>
+            <h3>Troubleshooting</h3>
+            <p>
+                Ability to analyze problems and identify
+                possible solutions through logical thinking.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">💻</div>
+            <h3>Technology Skills</h3>
+            <p>
+                Interest in computer technology, programming,
+                robotics, and automation systems.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🤝</div>
+            <h3>Teamwork</h3>
+            <p>
+                Willingness to cooperate, share ideas,
+                and work effectively with other people.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon">🗣️</div>
+            <h3>Communication</h3>
+            <p>
+                Ability to communicate ideas, listen to others,
+                and participate in group activities.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- EDUCATION SECTION -->
+<section id="education">
+
+    <h2 class="section-title">Education &amp; Experience</h2>
+
+    <div class="education-box">
+
+        <h3>🎓 Bachelor of Science in Mechatronics</h3>
+
+        <p><strong>School:</strong>
+            Cebu Technological University</p>
+
+        <p><strong>Campus:</strong> Danao Campus</p>
+
+        <p><strong>Status:</strong> Currently Studying</p>
+
+        <p>
+            Currently developing knowledge and practical skills
+            in mechanical systems, electrical and electronic
+            circuits, automation, robotics, and engineering technology.
+        </p>
+
+    </div>
+
+    <div class="experience-box">
+
+        <h3>💼 Work Experience</h3>
+
+        <p>
+            I do not have formal work experience yet because
+            I am currently focused on my studies.
+        </p>
+
+        <p>
+            However, I am continuously gaining academic knowledge,
+            developing technical skills, and participating in
+            hands-on learning activities related to Mechatronics.
+            These experiences help prepare me for future
+            professional opportunities.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact">
+
+    <h2 class="section-title">Let's Connect!</h2>
+
+    <div class="contact-container">
+
+        <p>
+            Thank you for visiting my personal portfolio!
+            If you want to connect, share ideas, or know more
+            about my interests in Mechatronics, feel free to
+            contact me.
+        </p>
+
+        <div class="contact-info">
+
+            <h3>Contact Me</h3>
+
+            <p>📧 Email Address:</p>
+
+            <p>
+                <a href="mailto:crisfuerzas07@gmail.com">
+                    crisfuerzas07@gmail.com
+                </a>
+            </p>
+
+            <a href="mailto:crisfuerzas07@gmail.com" class="btn">
+                Send Me an Email
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Crisruen Fuerzas | Personal Portfolio</p>
+    <p>BS Mechatronics Student | CTU – Danao Campus</p>
+    <p>Learning Today, Innovating Tomorrow.</p>
+</footer>
+
+
+
+
+<script>
+document.querySelectorAll('nav a[href^="#"]').forEach(function(link) {
+    link.addEventListener('click', function(event) {
+        var target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+            event.preventDefault();
+            target.scrollIntoView({ behavior: 'smooth' });
+        }
+    });
+});
+</script>
+
+</body>
+</html>
